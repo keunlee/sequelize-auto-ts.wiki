@@ -12,3 +12,5 @@
 
 * refactor/update the templating language for codegen 
 
+* make the tooling npm packageable
+
